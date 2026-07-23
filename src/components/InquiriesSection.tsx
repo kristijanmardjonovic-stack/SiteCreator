@@ -161,7 +161,7 @@ export const InquiriesSection: React.FC<InquiriesSectionProps> = ({ onNavigateTo
           </form>
 
           <p className="text-[11px] text-slate-400 dark:text-slate-500 mt-6 pt-4 border-t border-slate-100 dark:border-slate-800">
-            {t('securityPinNotice')} (0513)
+            {t('securityPinNotice')}
           </p>
 
         </div>
@@ -179,7 +179,7 @@ export const InquiriesSection: React.FC<InquiriesSectionProps> = ({ onNavigateTo
           <div>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300 text-xs font-bold uppercase tracking-wider mb-3 border border-emerald-200 dark:border-emerald-800">
               <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
-              <span>{language === 'sq' ? 'Sistemi i shkyçur (PIN 0513)' : language === 'en' ? 'System Unlocked (PIN 0513)' : 'Sistem Otključan (Šifra 0513)'}</span>
+              <span>{language === 'sq' ? 'Sistemi i shkyçur' : language === 'en' ? 'System Unlocked' : 'Sistem Otključan'}</span>
             </div>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
               {t('inquiriesTitle')} ({inquiries.length})

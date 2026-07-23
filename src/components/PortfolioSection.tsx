@@ -99,7 +99,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onContactCli
               </h2>
               <span className="inline-flex items-center gap-1 text-[10px] font-medium text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-2.5 py-0.5 rounded-full">
                 <Lock className="w-3 h-3 text-blue-600 dark:text-blue-400" />
-                <span>Objave Zaštićene Šifrom (0513)</span>
+                <span>Zaštićeno Šifrom Vlasnika</span>
               </span>
             </div>
             <h3 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">

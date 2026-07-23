@@ -120,6 +120,9 @@ const translations: Record<Language, Record<string, string>> = {
     // Inquiries (Inbox)
     inquiriesTitle: 'Pristigli Upiti Klijenata',
     protectedZone: 'Zaštićena Zona Upita',
+    pinPrompt: 'Za pristup pristiglim porukama i upitima klijenata unesite vašu tajnu šifru vlasnika.',
+    enterPinPlaceholder: 'Unesite šifru...',
+    securityPinNotice: 'Pristup je namijenjen isključivo vlasniku sajta.',
     enterPin: 'Unesite tajnu šifru vlasnika',
     unlockBtn: 'Otključaj Upite',
     wrongPin: 'Pogrešna šifra! Pokušajte ponovo.',
@@ -243,6 +246,9 @@ const translations: Record<Language, Record<string, string>> = {
     // Inquiries (Inbox)
     inquiriesTitle: 'Kërkesat e Arritura të Klientëve',
     protectedZone: 'Zona e Mbrojtur e Kërkesave',
+    pinPrompt: 'Për të parë mesazhet dhe kërkesat e klientëve, shkruani fjalëkalimin tuaj sekret.',
+    enterPinPlaceholder: 'Shkruani fjalëkalimin...',
+    securityPinNotice: 'Qasje vetëm për pronarin e uebsajtit.',
     enterPin: 'Shkruani fjalëkalimin e pronarit',
     unlockBtn: 'Zhblloko Kërkesat',
     wrongPin: 'Kodi i gabuar! Provoni përsëri.',
@@ -366,6 +372,9 @@ const translations: Record<Language, Record<string, string>> = {
     // Inquiries (Inbox)
     inquiriesTitle: 'Received Client Inquiries',
     protectedZone: 'Protected Inquiries Area',
+    pinPrompt: 'To access client messages and inquiries, enter your secret owner PIN.',
+    enterPinPlaceholder: 'Enter PIN...',
+    securityPinNotice: 'Access restricted to the site owner.',
     enterPin: 'Enter owner secret PIN',
     unlockBtn: 'Unlock Inquiries',
     wrongPin: 'Wrong PIN! Please try again.',
