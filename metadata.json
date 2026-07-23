@@ -1,0 +1,6 @@
+{
+  "name": "Izrada Sajtova - Restorani, Apartmani i Biznis",
+  "description": "Izrada modernih i brzi sajtova za restorane, jelovnike, apartmane, male i kućne biznise. Kontakt: 068 146 420.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
